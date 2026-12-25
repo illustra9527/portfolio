@@ -421,13 +421,13 @@ main .about .container .about_right .statement {
   color: #5F6264;
 }
 
-.swiper-container {
+.swiper {
   width: 80%;
   padding-top: 50px;
   padding-bottom: 50px;
 }
 
-.swiper-container .swiper-slide {
+.swiper .swiper-slide {
   width: 500px;
 }
 
